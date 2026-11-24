@@ -1,0 +1,90 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+.output
+.vinxi
+.tanstack/**
+.nitro
+*.local
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Supabase secrets
+supabase/.temp/
+
+# Temporary protection for existing legacy SQL files
+/*.sql
+/migrations/*.sql
+/supabase/*.sql
+
+# Old People Hub documentation
+/PEOPLE_HUB*.md
+
+
+# Exclude legacy People Hub SQL files
+/supabase/*.sql
+
+# Exclude legacy employee data
+/hr_employees_top.txt
+
+# Exclude personal offer letter documents
+/Offer Letter.docx
+/Offer Letter.pdf
+
+
+
+# Exclude old test-user creation function
+/CREATE_TEST_USERS_FUNCTION.ts
+
+
+/CREATE_TEST_USERS_GUIDE.md
+/CREATE_TEST_USERS_FUNCTION.ts
+
+
+# Exclude old test-user files containing demo credentials
+/CREATE_TEST_USERS_GUIDE.md
+/CREATE_TEST_USERS_FUNCTION.ts/DEPLOYMENT.md
+
+# Offer letter template pending review
+/public/offer-letter-template.docx
+
+# Offer letter template pending review
+/public/offer-letter-template.docx
+
+# Exclude login troubleshooting notes pending review
+/FIX_LOGIN_ERROR.md
+
+# Exclude pending-review files
+/offer/
+/public/offer-signature.png
+/DEPLOYMENT.md
+/TEST_USERS_README.md
+/TEST_USERS_SUMMARY.md
+/TEST_USERS_VISUAL.md
